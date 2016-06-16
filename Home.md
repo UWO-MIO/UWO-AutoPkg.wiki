@@ -1,5 +1,9 @@
 # University of Wisconsin Oshkosh AutoPkg Wiki
 
+### Notes
+All of the munki recipes are configured to go to Catalog "Incoming". This is to seperate the automatic downloads versus the ones that are currently in development.
+
+
 ## Current Applications
 * Acrobat DC
 * Adium
