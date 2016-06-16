@@ -42,4 +42,4 @@ All of the munki recipes are configured to go to Catalog "Incoming". This is to 
 * VLC
 * VMWare Fusion
 * WMWare Horizon Client
-* Wunderlist
+* Wunderlist "*"
