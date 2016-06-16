@@ -43,3 +43,5 @@ All of the munki recipes are configured to go to Catalog "Incoming". This is to 
 * VMWare Fusion
 * WMWare Horizon Client
 * Wunderlist "*"
+
+"*" Indicates that application requires app to be downloaded from App Store. Use [AppStoreApp](https://github.com/UWO-MIO/UWO-AutoPkg/tree/master/AppStoreApp)
